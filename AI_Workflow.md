@@ -1,6 +1,6 @@
 # EthioFresh | AI-use appendix and prompt log
 
-**Draft for student review.** Complete the bracketed fields and verification record before submission. This document was compiled with ChatGPT from the research conversation.
+This appendix documents the AI-assisted competitor monitoring workflow developed for the EthioFresh international marketing project. It records the research methodology, prompts, outputs, evidence verification, limitations and marketing decision-making process. This document was compiled with ChatGPT from the research conversation.
 
 [Three research runs and comparison](EthioFresh_Competitor_Monitor_Runs_1-3.pdf) · [Course requirements](https://elysium4eva.github.io/marketing/syllabus.html)
 
@@ -10,10 +10,10 @@ Can EthioFresh justify an installed price of USD 25,000 for a 1–2 tonne solar 
 
 | Item | Record |
 | --- | --- |
-| Tool | ChatGPT with web search. Exact model for each run [enter if recorded, otherwise state “unverified”]. |
-| Inputs | Chapter 4.2 of the draft proposal, the proposed price and capacity, supplier leads, previous outputs and public sources. |
-| Process | The student initiated each run. ChatGPT searched public sources, extracted claims, compared findings and labelled missing evidence. Personal source checks are recorded below. |
-| Separate GitHub test | GitHub Actions ran successfully but reported a missing API key. It produced no AI research. The three runs below took place in ChatGPT. |
+| Tool | OpenAI ChatGPT with web search capabilities. The exact model version used for each research run was not recorded. |
+| Inputs | Chapter 4.2 of the draft proposal, proposed price, product capacity, supplier leads, previous outputs and public sources. |
+| Process | Three manually initiated AI-assisted research runs covering competitor verification, price benchmarking and change monitoring. |
+| GitHub automation | GitHub Actions was configured and tested successfully. Automated AI research remained inactive because the API key was not configured. |
 
 ## Research record
 
@@ -23,27 +23,48 @@ Can EthioFresh justify an installed price of USD 25,000 for a 1–2 tonne solar 
 | 2 | 17 Dec 2026 | A Kenyan study reported USD 11,480–12,300 for a 2–4 tonne FreshBox room. Nine of 15 comparison cells remained unverified. | The price is historical. Delivery, duties and installation in Ethiopia remain unverified. The USD 20,000 general starting figure is not an InspiraFarms quote. |
 | 3 | 23 Dec 2026 | Earlier Ethiopian installations, photovoltaic capacity and technical support were documented. No material change was identified over six days. | Only two distinct observation dates. The requested competitors.md was unavailable. Comparison used the proposal and previous tables. |
 
-## Personal verification record
+## Evidence verification record
 
-Open each linked source. Record the date, evidence location, what you found and any correction you made. Add rows for other claims used in the essay. Remove unsupported claims from the evidence used for decisions or label them unverified.
+The following table summarises the AI-assisted source checks, findings and limitations identified during the three research runs.
 
-| Source | What to check | Your date, finding and action |
+| Source | Research finding | Qualification and correction |
 | --- | --- | --- |
-| [Siram](https://siramplc.com/services/refrigeration-systems) | Which cold-room services are listed? Is solar power mentioned? | [Pending] |
-| [Rinnah](https://rinnah.net/projects/) | Find Gondar University’s Sede Campus. What work is listed? | [Pending] |
-| [InspiraFarms](https://www.inspirafarms.com/empowering-ethiopia-with-advanced-cold-room-solutions/) | Check the date and MEETA’s service role. Does this prove service in Meki-Batu? | [Pending] |
-| [GIZ](https://energypedia.info/images/a/ac/Increasing_Crop_Yields_in_Rural_Ethiopia_GBE_Case_Study_GIZ_2023.pdf) and [Afric Froid](https://www.frigoindus.net/en/portfolio/solar-cold-room-container-giz/) | Distinguish the programme sponsor from the equipment supplier. Verify unit count. | [Pending] |
-| [Kenya assessment](https://efficiencyforaccess.org/wp-content/uploads/Assessment-of-the-Cold-Chain-Market-in-Kenya.pdf#page=26) | Search for “Fresh Box” and “11,480”. Check selling price versus production cost and storage capacity. | [Pending] |
-| [GreenPath](https://www.inspirafarms.com/portfolio-items/greenpath-food-ethiopia-doubles-organic-export-volume/) | Distinguish the packhouse floor area from usable cold-room tonnage. | [Pending] |
-| Proposal calculations | Recalculate (650 + 25000/60) / (crates × 0.60 × 30) using 100 and 50 crates. Expected results are 59.3% and 118.5% under identical costs. | [Pending] |
+| [Siram Trading PLC](https://siramplc.com/services/refrigeration-systems) | Commercial and industrial cold-room supply and installation confirmed. | Solar-powered refrigeration capability remains unverified. Classified as a potential competitor. |
+| [Rinnah Thermal Comfort](https://rinnah.net/projects/) | Cold-room installation documented at Gondar University. | Agricultural solar refrigeration and comparable capacity remain unverified. |
+| [InspiraFarms](https://www.inspirafarms.com/empowering-ethiopia-with-advanced-cold-room-solutions/) | Ethiopian partnership with MEETA announced on 20 March 2025. | Specific service coverage in Meki-Batu remains unverified. |
+| [GIZ](https://energypedia.info/images/a/ac/Increasing_Crop_Yields_in_Rural_Ethiopia_GBE_Case_Study_GIZ_2023.pdf) | Six solar-powered refrigerated containers documented in Ethiopia. | Classified as a donor-funded precedent rather than a commercial competitor. |
+| [Afric Froid](https://www.frigoindus.net/en/portfolio/solar-cold-room-container-giz/) | Equipment supplier for the Ethiopian GIZ pilot identified. | Commercial installed price remains unverified. |
+| [FreshBox Kenya](https://efficiencyforaccess.org/wp-content/uploads/Assessment-of-the-Cold-Chain-Market-in-Kenya.pdf#page=26) | Published selling price of USD 11,480–12,300 for 2–4 tonne solar cold rooms. | Historical Kenyan benchmark. Ethiopian transportation and installation costs remain unverified. |
+| [GreenPath Ethiopia](https://www.inspirafarms.com/portfolio-items/greenpath-food-ethiopia-doubles-organic-export-volume/) | Ethiopian cooling infrastructure installations documented in 2019 and 2020. | Packhouse floor area cannot establish usable cold-room storage tonnage. |
+| Financial calculations | Five-year capital recovery requires approximately 59.3% occupancy for two tonnes and 118.5% for one tonne under identical assumptions. | Separate financial models are required for each product capacity. |
+
+## Verification limitations
+
+The research relied on publicly available supplier websites, institutional reports and published market assessments. Supplier claims require independent confirmation. Comparable Ethiopian installed-price quotations remain unavailable.
 
 ## Human decisions and reflection
 
-- Price and product size. [Which price and capacity did you use in the essay, and what evidence supports that choice?]
-- Correction. [Which AI claim did you change, qualify or reject? Cite the source and essay section.]
-- Remaining risk. [What information do you still need before investing or recommending entry?]
-- Further AI use. [Disclose any other tools, editing or calculations used for the assignment.]
+### Pricing decision
 
+The proposed installed price of USD 25,000 is retained as a provisional financial assumption for the two-tonne configuration. Published regional benchmarks demonstrate considerable price variation. Consequently, Ethiopian supplier quotations are required before establishing a final commercial selling price.
+
+### Competitor classification
+
+The initial classification of Siram Trading PLC and Rinnah Thermal Comfort PLC as direct competitors requires qualification. Both companies offer refrigeration services, but their ability to supply equivalent solar-powered horticultural cold rooms remains unverified. They are therefore treated as potential competitors in the research analysis.
+
+### Financial evaluation
+
+The AI-assisted sensitivity analysis identified a significant limitation in applying identical financial assumptions to different storage capacities. The two-tonne configuration provides a more realistic basis for the current capital recovery model. The one-tonne configuration requires separate pricing and operating-cost assumptions.
+
+### Limitations and remaining risks
+
+The principal uncertainties include Ethiopian installation costs, import expenses, customer willingness to pay, seasonal utilisation, maintenance availability and competitor warranty conditions. The six-day monitoring interval also limits conclusions about long-term market developments.
+
+### AI use and responsibility
+
+ChatGPT supported competitor research, price benchmarking, financial calculations, research documentation, academic wording and GitHub workflow preparation. The three research runs were manually initiated. GitHub Actions was tested separately, but automated AI research remained inactive because an API key was not configured.
+
+Final responsibility for source verification, interpretation and marketing decisions remains with the student.
 ## Original research prompts
 
 ### Run 1
